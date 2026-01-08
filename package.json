@@ -1,0 +1,15 @@
+{
+  "name": "finance-tracker",
+  "version": "1.0.0",
+  "description": "Personal finance tracker with React frontend and Node.js backend",
+  "scripts": {
+    "dev": "npm run dev:server & npm run dev:client",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": ["finance", "tracker", "react", "express"],
+  "author": "",
+  "license": "ISC"
+}
